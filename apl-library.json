@@ -1,0 +1,20 @@
+{
+  "name": "sensai_utils",
+  "package": "sensai-utils",
+  "version": "1.0.0",
+  "title": "مكتبة sensai_utils — مكتبة sensai للغة APL للغة APL",
+  "description": "مكتبة sensai للغة APL. كلمات عربية للغة APL تلف حزمة sensai.",
+  "entry": "sensai_utils_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sensai-utils"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sensai_utils"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sensai_utils"
+}
